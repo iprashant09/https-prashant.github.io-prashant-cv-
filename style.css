@@ -1,0 +1,26 @@
+:root {
+  --primary-color: #2c3e50;
+  --accent-color: #3498db;
+  --font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f4f4;
+  color: var(--primary-color);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: var(--accent-color);
+}
